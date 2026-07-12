@@ -1,0 +1,22 @@
+CODEALPHA - EXPLORATORY DATA ANALYSIS SUMMARY REPORT
+Dataset: Titanic Passenger Data
+
+Missing Values:
+             missing_count  missing_pct
+deck                   688        77.22
+age                    177        19.87
+embarked                 2         0.22
+embark_town              2         0.22
+
+Hypothesis Test 1 (Class vs Survival): p=0.00000
+Hypothesis Test 2 (Gender vs Survival): p=0.00000
+Hypothesis Test 3 (Age vs Survival): p=0.04119
+
+1. Overall survival rate: 38.4%
+2. Survival rate by class -> 1st: 63.0%, 2nd: 47.3%, 3rd: 24.2%
+   => Wealthier passengers (1st class) had a much higher chance of survival.
+3. Survival rate by gender -> Female: 74.2%, Male: 18.9%
+   => "Women and children first" policy is clearly reflected in the data.
+4. The 'deck' and 'age' columns have the most missing data and would need imputation
+   or removal before building predictive models.
+5. Fare and Pclass are negatively correlated, confirming fare is a good proxy for class/wealth.
